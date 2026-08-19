@@ -185,7 +185,6 @@ function App() {
 
   // Greeting State
   const [greeting, setGreeting] = useState('');
-  
 
   // 1. Dynamic Greeting based on time of day
   useEffect(() => {
