@@ -184,7 +184,7 @@ function App() {
   const [saveStatus, setSaveStatus] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
 
   // Greeting State
-  // const [greeting, setGreeting] = useState('');
+  const [jobs, setJobs] = useState([]);
 
   // 1. Dynamic Greeting based on time of day
   useEffect(() => {
