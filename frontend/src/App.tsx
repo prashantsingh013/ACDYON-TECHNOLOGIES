@@ -185,6 +185,7 @@ function App() {
 
   // Greeting State
   const [greeting, setGreeting] = useState('');
+  
 
   // 1. Dynamic Greeting based on time of day
   useEffect(() => {
@@ -504,7 +505,12 @@ function App() {
         {/* Tab 1: Job Board */}
         {activeTab === 'jobs' && (
           <>
-
+            {/* Dynamic Greeting */}
+            {greeting && (
+              <div className="welcome-greeting">
+                {greeting}
+              </div>
+            )}
 
             {/* Search Filters with Sentinel Grid borders */}
             <div className="grid-container-tech" style={{ background: 'transparent', border: 'none' }}>

@@ -1329,3 +1329,40 @@ a {
   color: var(--warning-color);
   background: rgba(245, 158, 11, 0.08);
 }
+
+/* Dynamic Greeting Banner */
+.welcome-greeting {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  background: linear-gradient(135deg, rgba(22, 28, 45, 0.65), rgba(30, 41, 72, 0.4));
+  border: 1px solid var(--border-color);
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  clip-path: polygon(
+    var(--cut) 0%, 
+    100% 0%, 
+    100% calc(100% - var(--cut)), 
+    calc(100% - var(--cut)) 100%, 
+    0% 100%, 
+    0% var(--cut)
+  );
+  animation: welcomeFadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(10px);
+}
+
+@keyframes welcomeFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
